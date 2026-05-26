@@ -1,0 +1,41 @@
+{
+  "source": {
+    "url": "https://wrangle.ai/",
+    "extractedAt": "2026-05-25T16:51:51.244Z",
+    "extractor": "dembrandt"
+  },
+  "colors": {
+    "palette": [],
+    "cssVariables": {}
+  },
+  "typography": {
+    "headingFont": "Geist",
+    "bodyFont": "Geist"
+  },
+  "spacing": {
+    "scale": [
+      "8px",
+      "10px",
+      "12px",
+      "14px",
+      "16px",
+      "18px",
+      "24px",
+      "32px",
+      "40px",
+      "48px",
+      "64px",
+      "80px",
+      "96px",
+      "100px",
+      "120px",
+      "180px"
+    ]
+  },
+  "radius": {
+    "scale": []
+  },
+  "shadows": {
+    "scale": []
+  }
+}
